@@ -1,0 +1,95 @@
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Manrope", sans-serif;
+}
+
+/* Adjust the position of pagination dots */
+.swiper-pagination {
+  bottom: 20px !important; /* Adjust distance from the bottom */
+  margin-top: 20px !important; /* Add margin to push dots downwards */
+}
+
+/* Adjust the size and spacing of pagination dots */
+.swiper-pagination-bullet {
+  width: 12px !important; /* Increase dot size */
+  height: 12px !important; /* Increase dot size */
+  border: none !important; /* Remove border */
+  background: #181a1e !important; /* Adjust dot color */
+  opacity: 0.5 !important; /* Reduce opacity for inactive dots */
+  margin: 0 8px !important; /* Increase margin between dots */
+}
+
+/* Adjust the styling of active pagination dot */
+.swiper-pagination-bullet-active {
+  background: #0067ff !important;
+  opacity: 1 !important; /* Ensure full opacity for active dot */
+}
+
+/* Adjust the background and shadow of the next slide */
+.swiper-slide.swiper-slide-next {
+  background: #0067ff !important;
+  border-radius: 12px !important; /* Fix typo in border-radius */
+  box-shadow: 0px 20px 70px rgba(0, 103, 255, 0.3) !important; /* Adjust shadow properties */
+}
+
+/* Adjust the color of text on the next slide */
+.swiper-slide.swiper-slide-next h4,
+.swiper-slide.swiper-slide-next p {
+  color: #fff !important;
+}
+
+/* Add padding to the bottom of the swiper container */
+.swiper {
+  padding-bottom: 70px !important;
+}
+
+.sticky__header{
+  width: 100%;
+  height: 80px;
+  line-height: 80px;
+  position:sticky;
+  top: 0;
+  left: 0;
+  z-index: 99999;
+  background: white;
+  box-shadow: 3px 3px -8px 3px #ddd;
+}
+
+
+@media only screen and (max-width: 768px){
+  .navigation{
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 100;
+    background: #00000084;
+    display: none;
+  }
+
+  .menu{
+    width: 15rem;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    right: 0;
+    background: #fff;
+    z-index: 200;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    line-height: 30px;
+  }
+
+  .show__menu{
+    display: block;
+  }
+}
